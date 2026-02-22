@@ -29,6 +29,21 @@ const Page = () => {
             in accordance with this policy.
           </p>
 
+          {/* === IMPORTANT MEDICAL DISCLAIMER === */}
+          <div className="my-8 p-6 bg-amber-50 border-l-4 border-amber-500 rounded-r-lg">
+            <p className="font-semibold text-amber-800 text-base mb-3">
+              Important Medical Disclaimer
+            </p>
+            <p className="text-gray-800 leading-relaxed">
+              <strong>This app is for record keeping only.</strong> It is <strong>not</strong> a substitute for professional medical advice, diagnosis, or treatment. 
+              Always seek the advice of your physician or other qualified health provider with any questions you may have regarding a medical condition. 
+              Never disregard professional medical advice or delay in seeking it because of something you have read or stored in this application.
+            </p>
+            <p className="mt-4 text-gray-700 italic">
+              MediVault does not provide medical advice, and we do not claim any diagnostic accuracy.
+            </p>
+          </div>
+
           {/* 1 */}
           <h2 className="text-lg font-semibold text-gray-900 pt-6">
             1. Information We Collect
@@ -230,6 +245,7 @@ const Page = () => {
 
           <p>Email: 2016appsingh@gmail.com</p>
 
+          {/* 12 */}
           <h2 className="text-lg font-semibold text-gray-900 pt-6">
             12. Consent
           </h2>
@@ -239,6 +255,14 @@ const Page = () => {
             Privacy Policy and consent to the collection, use, and disclosure of your
             information as described herein.
           </p>
+
+          {/* Repeat disclaimer for reinforcement */}
+          <div className="mt-8 p-5 bg-gray-50 border border-gray-200 rounded-lg text-sm">
+            <p className="font-medium text-gray-800">
+              Reminder: This application is strictly for personal health record keeping. 
+              It does not provide medical advice, diagnosis, or treatment recommendations.
+            </p>
+          </div>
 
           <p className="pt-6 font-medium">
             Your privacy matters to us. We are committed to protecting your health information and maintaining transparency.
