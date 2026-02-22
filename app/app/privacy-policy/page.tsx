@@ -90,7 +90,6 @@ const Page = () => {
             <li>App features used</li>
             <li>Time and date of access</li>
             <li>Session duration</li>
-            <li>Error logs and crash reports</li>
             <li>Google OAuth tokens (if using Google Sign-In)</li>
             <li>Authentication session data</li>
             <li>Login timestamps</li>
